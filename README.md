@@ -4,13 +4,17 @@
 
 <p align="center">
   <a href="https://github.com/gttthuang">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=gttthuang&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="Hsiang-Sheng Huang's GitHub statistics" />
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=gttthuang&layout=compact&langs_count=8&theme=algolia" alt="Most-used languages" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gttthuang&show_icons=true&theme=algolia&include_all_commits=true&hide_rank=true" alt="Hsiang-Sheng Huang's GitHub statistics" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gttthuang&layout=compact&langs_count=8&theme=algolia&exclude_repo=Introduction-to-Database-Systems" alt="Most-used languages" />
   </a>
 </p>
 
 ## Education
 
+- **National Taiwan University (NTU)**, Taipei, Taiwan
+  - M.S. in Electrical Engineering, Sep 2026 – Jun 2028
+    - Network Database Lab, Advisor: Prof. Ming-Syan Chen
+    - Division: Master Program of Cybersecurity
 - **National Tsing Hua University (NTHU)**, Hsinchu, Taiwan
   - B.S. in Computer Science, Sep 2022 – Jun 2026
 
